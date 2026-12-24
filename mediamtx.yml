@@ -1,0 +1,25 @@
+# LOCAL PC CONFIG ONLY — DO NOT UPLOAD THIS FILE TO PUBLIC GITHUB.
+# Replace YOUR_DVR_PASSWORD with the DVR admin password on your own PC.
+# If the password contains URL-reserved characters, URL-encode them first.
+# Example: @ becomes %40, # becomes %23, : becomes %3A, / becomes %2F.
+
+logLevel: info
+
+rtsp: true
+rtspAddress: :8554
+
+hls: true
+hlsAddress: :8888
+hlsAllowOrigins: ['*']
+hlsVariant: mpegts
+
+paths:
+  camera1:
+    source: rtsp://admin:YOUR_DVR_PASSWORD@192.168.1.3:554/mode=real&idc=1&ids=1
+    sourceOnDemand: yes
+    rtspTransport: tcp
+
+  camera2:
+    source: rtsp://admin:YOUR_DVR_PASSWORD@192.168.1.3:554/mode=real&idc=2&ids=1
+    sourceOnDemand: yes
+    rtspTransport: tcp
