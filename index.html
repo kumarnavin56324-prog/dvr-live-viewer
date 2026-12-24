@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DVR Live Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>DVR Live Viewer</h1>
+      <p>D-Link DVR · Live CCTV</p>
+    </div>
+    <span class="status-pill"><span class="status-dot"></span><span id="connection-state">Ready</span></span>
+  </header>
+
+  <main>
+    <section class="intro">
+      <h2>Camera Monitor</h2>
+      <p>Select a camera to view its live stream.</p>
+    </section>
+
+    <section class="camera-actions" aria-label="Camera selection">
+      <button class="camera-button active" data-camera="1" onclick="playCamera(1)">Camera 1</button>
+      <button class="camera-button" data-camera="2" onclick="playCamera(2)">Camera 2</button>
+    </section>
+
+    <section class="player-card">
+      <div class="player-heading">
+        <strong id="camera-title">Camera 1</strong>
+        <span id="player-state">Waiting for stream</span>
+      </div>
+      <video id="video" controls autoplay muted playsinline></video>
+      <p id="status" role="status">Set the MediaMTX HLS address in script.js to start playback.</p>
+    </section>
+    <footer><p>Private CCTV viewer · Keep DVR credentials out of this public website.</p></footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/hls.js@1"></script>
+  <script src="script.js"></script>
+</body>
+</html>

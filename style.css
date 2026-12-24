@@ -1,0 +1,21 @@
+* { box-sizing: border-box; }
+:root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; }
+body { margin: 0; min-height: 100vh; background: #101827; color: #eef3fb; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 22px max(5vw, 20px); background: #172338; border-bottom: 1px solid #2c3b52; }
+h1 { margin: 0; font-size: 1.45rem; }
+.topbar p, .intro p, footer p { margin: 6px 0 0; color: #aab8cc; }
+.status-pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 12px; border: 1px solid #3a4b63; border-radius: 30px; color: #cbd7e7; font-size: .85rem; }
+.status-dot { width: 8px; height: 8px; border-radius: 50%; background: #e0ad4f; }
+main { width: min(900px, 92vw); margin: 38px auto; }
+.intro { margin-bottom: 22px; }
+.intro h2 { margin: 0; font-size: 1.3rem; }
+.camera-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.camera-button { padding: 12px 20px; border: 1px solid #435570; border-radius: 9px; background: #1a2940; color: #eaf1fb; font-size: 1rem; cursor: pointer; }
+.camera-button.active { background: #2563a6; border-color: #4c9be8; }
+.player-card { overflow: hidden; padding: 16px; border: 1px solid #2d405b; border-radius: 14px; background: #172338; }
+.player-heading { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 12px; color: #dce7f6; }
+#player-state { color: #aab8cc; font-size: .9rem; }
+video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #05080d; border-radius: 8px; }
+#status { margin: 12px 0 0; color: #aab8cc; line-height: 1.5; }
+footer { margin: 24px 0; text-align: center; font-size: .85rem; }
+@media (max-width: 520px) { .topbar { align-items: flex-start; flex-direction: column; } .player-heading { flex-direction: column; } }
